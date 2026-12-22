@@ -1,0 +1,9 @@
+{
+  "kind": "library",
+  "os": "ubuntu-latest",
+  "feed": "github",
+  "project": "src/Serenity.HomeAssistant",
+  "runtimes": ["win-x64","linux-x64","osx-arm64"],
+  "localFeed": "",
+  "nugetUser": "rumbu13"
+}

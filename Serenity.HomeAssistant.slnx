@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+    <File Path="README.md" />
+    <File Path="release.json" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Serenity.HomeAssistant.Playground/Serenity.HomeAssistant.Playground.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Serenity.HomeAssistant/Serenity.HomeAssistant.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Serenity.HomeAssistant.Tests/Serenity.HomeAssistant.Tests.csproj" />
+  </Folder>
+</Solution>
