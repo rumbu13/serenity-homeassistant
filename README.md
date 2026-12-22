@@ -81,6 +81,29 @@ await client.CallServiceAsync(
         EntityId: ["light.kitchen"]));
 ```
 
+### Registry and integration queries
+
+The extension methods also expose Home Assistant registries and service metadata as typed models:
+
+```csharp
+var devices = await client.GetDevicesAsync();
+var areas = await client.GetAreasAsync();
+var floors = await client.GetFloorsAsync();
+var labels = await client.GetLabelsAsync();
+var services = await client.GetServicesAsync();
+
+// Pass a scope to query one category group; omit it to combine automation, script, and scene categories.
+var automationCategories = await client.GetCategoriesAsync(scope: "automation");
+var allCategories = await client.GetCategoriesAsync();
+
+// Filter integrations by domain, or omit the argument to get all entries.
+var hueEntries = await client.GetIntegrationsAsync(domain: "hue");
+var allIntegrations = await client.GetIntegrationsAsync();
+
+// Replace this with a device ID from the device registry.
+var triggers = await client.GetDeviceTriggersAsync("device-registry-id");
+```
+
 For an API command without a typed helper, use `SendCommandAsync`:
 
 ```csharp
